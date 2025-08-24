@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #10a596, #0e8c80); /* Modern gradient */
+    min-height: 100vh;
+    color: #f8fafc;
+}
+
+/* Navbar */
+.navbar {
+    border-radius: 0 0 12px 12px;
+}
+
+/* Main result card */
+.result-card {
+    border-radius: 20px;
+    background: #ffffff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.result-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.2s ease forwards;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Stat cards (Score, Percentage, Correct) */
+.stat-card {
+    border-radius: 16px;
+    background: #ffffff;
+    padding: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card:hover {
+    background: #6b7280; /* Gray fill */
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.stat-card:hover h3,
+.stat-card:hover p {
+    color: #ffffff !important; /* Text turns white */
+}
+
+/* Answer Review card */
+.card-header {
+    border-radius: 12px 12px 0 0;
+}
+
+.card {
+    border-radius: 16px;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-primary {
+    background: #0e8c80;
+    border: none;
+}
+.btn-primary:hover {
+    background: #0c7369;
+    box-shadow: 0 0 15px rgba(14, 140, 128, 0.6);
+    transform: translateY(-3px);
+}
+
+.btn-outline-primary {
+    border: 2px solid #0e8c80;
+    color: #0e8c80;
+}
+.btn-outline-primary:hover {
+    background: #0e8c80;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(14, 140, 128, 0.6);
+    transform: translateY(-3px);
+}
+
+.btn-success {
+    background: #10a596;
+    border: none;
+}
+.btn-success:hover {
+    background: #0d857a;
+    box-shadow: 0 0 15px rgba(16, 165, 150, 0.6);
+    transform: translateY(-3px);
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 16px;
+    background: #ffffff;
+}
+.modal-header h5 {
+    font-weight: 700;
+    color: #333;
+}
+.modal-footer .btn {
+    border-radius: 30px;
+}
+
+/* Typography */
+h2.display-5 {
+    color: #222;
+    letter-spacing: 0.5px;
+}
+p.lead {
+    color: #444;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 2rem 1rem;
+    }
+    h2.display-5 {
+        font-size: 1.8rem;
+    }
+}

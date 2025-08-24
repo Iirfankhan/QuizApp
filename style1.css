@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #10a596, #10a596); /* Modern gradient background */
+    min-height: 100vh;
+    color: #f8fafc;
+}
+
+/* Background wrapper */
+.bg-gradient {
+    background: transparent; /* No overlay needed */
+}
+
+/* Main card */
+.landing-container .card {
+    border-radius: 20px;
+    background: #ffffff; /* solid white for contrast */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.landing-container .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.2s ease forwards;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Subject cards */
+.subject-card {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.subject-card .card {
+    border-radius: 16px;
+    background: #fff;
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.subject-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 220px; /* Equal height */
+}
+
+/* Subject icons */
+.subject-icon i {
+    transition: transform 0.3s ease;
+    font-size: 3rem;
+}
+.subject-card:hover .subject-icon i {
+    transform: rotate(10deg) scale(1.1);
+    color: #fff; /* icon turns white */
+}
+
+/* Card text */
+.subject-card h5 {
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.subject-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Hover effect - gray fill */
+.subject-card:hover .card {
+    background: #6b7280; /* Gray fill on hover */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transform: scale(1.05);
+}
+
+.subject-card:hover h5,
+.subject-card:hover p {
+    color: #fff; /* Text turns white */
+}
+
+/* Action buttons */
+.hover-glow {
+    transition: all 0.3s ease-in-out;
+}
+.hover-glow:hover {
+    box-shadow: 0 0 15px rgba(0,123,255,0.6);
+    transform: translateY(-3px);
+}
+
+/* Username modal */
+.modal-content {
+    border-radius: 16px;
+    background: #ffffff;
+}
+.modal-header h5 {
+    font-weight: 700;
+    color: #333;
+}
+.modal-footer .btn {
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+
+/* Typography */
+h1.display-4 {
+    color: #222;
+    letter-spacing: 1px;
+}
+p.lead {
+    color: #444;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 2rem 1rem;
+    }
+    h1.display-4 {
+        font-size: 2rem;
+    }
+    .subject-card .card-body {
+        height: 180px; /* smaller for mobile */
+    }
+}

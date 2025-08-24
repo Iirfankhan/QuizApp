@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #10a596, #0e8c80); /* Modern teal gradient */
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+/* Navbar */
+.navbar {
+    border-radius: 0 0 12px 12px;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+}
+.navbar .btn {
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+.navbar .btn:hover {
+    background: #fff;
+    color: #0e8c80;
+}
+
+/* Leaderboard Header */
+.leaderboard-icon i {
+    animation: pulse 2s infinite;
+}
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+h1.display-4 {
+    color: #222;
+    letter-spacing: 1px;
+}
+p.lead {
+    color: #475569;
+}
+
+/* Cards */
+.card {
+    border-radius: 16px;
+    background: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+/* Subject Filter Card */
+.card-body h5 {
+    font-weight: 700;
+    color: #0f172a;
+}
+.form-select {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+.form-select:focus {
+    border-color: #10a596;
+    box-shadow: 0 0 0 0.2rem rgba(16,165,150,0.25);
+}
+
+/* Leaderboard Table */
+.table thead th {
+    font-weight: 700;
+    color: #0f172a;
+}
+.table-hover tbody tr {
+    transition: background 0.3s ease;
+}
+.table-hover tbody tr:hover {
+    background: #e5e7eb; /* light gray hover */
+}
+
+/* Table cells */
+.table td, .table th {
+    vertical-align: middle;
+    padding: 1rem;
+}
+
+/* Card Header */
+.card-header {
+    font-weight: 700;
+    border-radius: 16px 16px 0 0 !important;
+}
+.card-header.bg-primary {
+    background: #10a596 !important;
+    color: #fff !important;
+}
+
+/* No Scores Card */
+#noScoresCard {
+    border: 2px dashed #cbd5e1;
+}
+#noScoresCard h5 {
+    font-weight: 600;
+    color: #64748b;
+}
+#noScoresCard p {
+    color: #94a3b8;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 25px;
+    padding: 10px 20px;
+    transition: all 0.3s ease-in-out;
+}
+.btn-outline-danger:hover {
+    background: #ef4444;
+    color: #fff;
+}
+.btn-primary {
+    background: #10a596;
+    border: none;
+}
+.btn-primary:hover {
+    background: #0e8c80;
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1.display-4 {
+        font-size: 2rem;
+    }
+    .navbar .btn {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+    }
+}

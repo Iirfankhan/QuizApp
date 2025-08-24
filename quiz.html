@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Question</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <div class="container-fluid min-vh-100 bg-gradient">
+        <!-- Header -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <i class="fas fa-brain me-2"></i>Quiz Master
+                </a>
+                <div class="d-flex align-items-center">
+                    <span class="badge bg-info me-3 fs-6" id="subjectBadge"></span>
+                    <span class="text-light me-3">Score: <span id="currentScore">0</span></span>
+                    <a href="index.html" class="btn btn-outline-light btn-sm">Exit Quiz</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Quiz Container -->
+        <div class="container mt-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Progress Bar -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-muted">Progress</span>
+                                <span class="text-muted"><span id="currentQuestion">1</span> of <span id="totalQuestions">10</span></span>
+                            </div>
+                            <div class="progress" style="height: 8px;">
+                                <div class="progress-bar bg-success" role="progressbar" id="progressBar" style="width: 10%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timer Card -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body text-center">
+                            <div class="timer-container">
+                                <div class="timer-circle" id="timerCircle">
+                                    <span class="timer-text" id="timerText">15</span>
+                                </div>
+                                <p class="mt-2 text-muted">Time Remaining</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question Card -->
+                    <div class="card border-0 shadow question-card">
+                        <div class="card-body p-4">
+                            <h4 class="question-text mb-4" id="questionText">Loading question...</h4>
+                            
+                            <div class="options-container" id="optionsContainer">
+                                <!-- Options will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="d-flex justify-content-between mt-4">
+                        <button class="btn btn-outline-secondary btn-lg" id="prevBtn" onclick="previousQuestion()" disabled>
+                            <i class="fas fa-arrow-left me-2"></i>Previous
+                        </button>
+                        <button class="btn btn-primary btn-lg" id="nextBtn" onclick="nextQuestion()" disabled>
+                            Next<i class="fas fa-arrow-right ms-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="quiz-data.js"></script>
+    <script src="quiz-script.js"></script>
+</body>
+</html>
